@@ -1,0 +1,39 @@
+# ─────────────────────────────
+# GLOBAL
+# ─────────────────────────────
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# ─────────────────────────────
+# BACKEND (FastAPI)
+# ─────────────────────────────
+backend/__pycache__/
+backend/*.py[cod]
+
+# virtual envs
+backend/venv/
+backend/.venv/
+backend/env/
+
+# python caches & tools
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.coverage
+backend/htmlcov/
+
+# db (if any)
+backend/*.sqlite3
+
+# ─────────────────────────────
+# FRONTEND (React / Vite)
+# ─────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# env files
+frontend/.env*
